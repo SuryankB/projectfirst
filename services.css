@@ -1,0 +1,198 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+html {
+    scrollbar-width: none;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    -ms-overflow-style: none;
+    display: flex;
+    flex-direction: column;
+    color: #333;
+}
+
+header {
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.span {
+    font-size: 25px;
+}
+
+#smart {
+    color: aliceblue;
+}
+
+#bins {
+    color: aqua;
+}
+
+.navbar {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #00ffff;
+}
+
+.toggle {
+    display: none;
+    font-size: 25px;
+    color: white;
+    cursor: pointer;
+}
+
+.services-section {
+    padding: 25px 0;
+    background-color: #f9f9f9;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.smartbin-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.smartbin-table thead {
+    background-color: #4CAF50;
+    color: #fff;
+}
+
+.smartbin-table th,
+.smartbin-table td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.smartbin-table th {
+    font-size: 18px;
+}
+
+.smartbin-table td {
+    font-size: 15px;
+    color: #555;
+}
+
+
+.order {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background-color: #e5e9f7;
+    color: #0b0202;
+    padding: 10px;
+    font-size: 20px;
+}
+
+.order a {
+    padding: 0 5px;
+    text-decoration: none;
+}
+
+.order a:hover {
+    color: #34c514;
+}
+
+.footer {
+    margin-top: auto;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 19px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+.social-footer a {
+    color: rgb(0, 234, 255);
+}
+
+.social-footer a:hover {
+    color: #f1f9ff;
+}
+.toggle {
+    display: none;
+    font-size: 26px;
+    color: white;
+    cursor: pointer;
+}
+
+
+@media screen and (max-width: 430px) {
+
+    .toggle {
+        display: block;
+        z-index: 1001;
+    }
+
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 250px;
+        height: 100%;
+        background-color: #333;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 15px;
+        transition: left 0.3s ease;
+        z-index: 1000;
+    }
+
+    .navbar.show {
+        left: 0;
+    }
+
+    .navbar li a {
+        font-size: 18px;
+        width: 100%;
+        padding: 10px;
+        border-radius: 4px;
+    }
+
+    .navbar li a:hover {
+        background-color: #00ffff;
+        color: black;
+    }
+}

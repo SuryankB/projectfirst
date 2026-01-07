@@ -1,0 +1,304 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+html {
+    scrollbar-width: none;
+}
+
+body {
+    -ms-overflow-style: none;
+}
+
+
+header {
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.span {
+    font-size: 25px;
+}
+
+#smart {
+    color: aliceblue;
+}
+
+#bins {
+    color: aqua;
+}
+
+.navbar {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #00ffff;
+}
+
+.toggle {
+    display: none;
+    font-size: 25px;
+    color: white;
+    cursor: pointer;
+}
+
+
+.hero {
+    height: 350px;
+    background-color: #00ffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 25px;
+    overflow: hidden;
+}
+
+#tech {
+    font-size: 20px;
+}
+
+
+.so,
+.aboutus,
+.aboutus2,
+.impact {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    overflow: hidden;
+}
+
+.so {
+    background-color: rgb(245, 250, 251);
+    border: 1px solid black;
+}
+
+.aboutus,
+.aboutus2 {
+    background-color: #128c7e;
+    color: #ffffff;
+}
+
+.impact {
+    background-color: #fafafa;
+    border: 1px solid black;
+    color: #000000;
+}
+
+
+.wastefact {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.wastefact div {
+    flex: 1;
+    height: 200px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    border: 2px solid #00ffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.food {
+    background: url('media/Untitled design.png') center/cover no-repeat;
+}
+
+.food h3 {
+    color: rgb(14, 192, 241);
+}
+
+.food p {
+    color: aliceblue;
+    margin-top: 10px;
+}
+
+.bacteria {
+    background: url('media/1.png') center/cover no-repeat;
+    color: aliceblue;
+}
+
+.bacteria h3 {
+    color: #00ffff;
+}
+
+.country {
+    background: url('media/2.png') center/cover no-repeat;
+    color: aliceblue;
+}
+
+.country h3 {
+    color: aqua;
+}
+
+
+.aboutus0,
+.aboutus3,
+.iimpact {
+    background-color: #e0f2f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.aboutus1,
+.aboutus4,
+.impact0 {
+    background-color: #ffffff;
+    border: 2px solid #b0bec5;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 35px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #00796b;
+    line-height: 1.6;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.aboutus1 img,
+.aboutus3 img,
+.impact0 img {
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+}
+
+.aboutus1 ul,
+.impact0 ul {
+    margin-top: 10px;
+    padding-left: 20px;
+    list-style-type: disc;
+}
+
+
+.reviews-section {
+    background-color: #f9f9f9;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.reviews-section h2 {
+    font-size: 24px;
+    color: #00796b;
+    margin-bottom: 20px;
+}
+
+.review {
+    background-color: #ffffff;
+    border: 1px solid #b0bec5;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 600px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+.review-text {
+    font-size: 18px;
+    color: #4f4f4f;
+}
+
+.review-author {
+    font-size: 16px;
+    color: #00796b;
+    font-weight: bold;
+}
+
+
+.footer {
+    gap: 5px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 19px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+.social-footer a {
+    color: rgb(7, 207, 238);
+}
+
+.social-footer a:hover {
+    color: #c4f3ff;
+}
+@media (max-width: 460px) {
+    
+    .toggle {
+        display: block;
+        z-index: 1001;
+    }
+
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 250px;
+        height: 100%;
+        background-color: #333;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 15px;
+        transition: left 0.3s ease;
+        z-index: 1000;
+    }
+
+    .navbar.show {
+        left: 0;
+    }
+
+    .navbar li a {
+        font-size: 18px;
+        width: 100%;
+        padding: 10px;
+        border-radius: 4px;
+    }
+
+    .navbar li a:hover {
+        background-color: #00ffff;
+        color: black;
+    }
+    .wastefact,
+    .aboutus1,
+    .aboutus4,
+    .impact0 {
+        flex-direction: column;
+        text-align: center;
+    }
+}

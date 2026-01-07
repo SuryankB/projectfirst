@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SmartBins</title>
+    <link rel="stylesheet" href="contactus.css">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+        <a href="index.html" style="text-decoration: none;">
+
+        <div class="span">
+            <span id="smart">smart</span><span id="bins">bins</span>
+        </div></a>
+        <ul class="navbar">
+            <li id="home"><a href="index.html">Home</a></li>
+            <li><a href="whatproblemwesolve.html">What Problem we Solve?</a></li>
+            <li><a href="Services.html">Services</a></li>
+            <li><a href="ContactUs.html">Contact Us</a></li>
+        </ul>
+        <div>
+            <a href="#" class="toggle"><i class="fa-solid fa-bars"></i></a>
+        </div>
+    </header>
+        <!-- Form Content -->
+        <form action="#" method="post" class="form">
+            <div><label for="name">Name</label></div>
+            <div><input type="text" id="name" name="name" required></div>
+    
+            <div><label for="email">Email</label></div>
+            <div><input type="email" id="email" name="email" required></div>
+    
+            <div><label for="address">Address</label></div>
+            <div><input type="text" id="address" name="address" required></div>
+    
+            <div><label for="mobile">Phone Number</label></div>
+            <div><input type="text" id="mobile" name="phone_number" pattern="[0-9]{10}" required></div>
+    
+            <div><label for="message">Any other Message</label></div>
+            <div><textarea id="message" name="message" rows="5" required></textarea></div>
+            <div><label for="type"></label></div>
+            <!-- Radio Button Group -->
+            <div class="radio-group">
+                <label>Do you have our app?</label>
+                <input type="radio" id="yes" name="app" value="yes">
+                <label for="yes">Yes</label>
+                <input type="radio" id="no" name="app" value="no">
+                <label for="no">No</label>
+            </div>
+            <div>
+            <div class="checkboxes">
+                Which type of dustbin you want?<br><br>
+                <select name="type" id="type">
+                    <option value="Basic">Basic SmartBin</option>
+                    <option value="Advanced SmartBin">Advanced SmartBin</option>
+                    <option value="Compact SmartBin">Compact SmartBin</option>
+                    <option value="Smart Recycling Bin">Smart Recycling Bin</option>
+                    <option value="Large-Capacity SmartBin">Large-Capacity SmartBin</option>    
+                </select>
+            </div>
+            </div>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+            
+        </form>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 smart<span style="color: aqua;">bin</span> | Innovating Urban Waste Management</p>
+        </div>
+         <div class="social-footer">
+    <a href="https://github.com/smartbin" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="https://linkedin.com/in/smartbin" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://twitter.com/smartbins" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="mailto:youremail@example.com"><i class="fas fa-envelope"></i></a>
+  </div>
+    </footer>
+    <script>document.addEventListener("DOMContentLoaded", function () {
+        const toggleButton = document.querySelector(".toggle");
+        const navbar = document.querySelector(".navbar");
+    
+        toggleButton.addEventListener("click", function () {
+            navbar.classList.toggle("show");
+        });
+    });
+    </script>
+</body>
+</html>

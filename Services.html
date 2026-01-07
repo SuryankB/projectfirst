@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBin Types | SmartBin Solutions</title>
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="services.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <a href="index.html" style="text-decoration: none;">
+
+        <div class="span" style="font-size: 25px;">
+            <span id="smart">smart</span><span id="bins">bins</span>
+        </div></a>
+        <ul class="navbar">
+                <li id="home"><a href="index.html">Home</a></li>
+                <li><a href="whatproblemwesolve.html">What Problem we Solve?</a></li>
+                <li><a href="Services.html">Services </a></li>
+                <li><a href="ContactUs.html">Contact Us</a></li>
+        </ul>
+        <div>    <a href="#"  class="toggle"><i class="fa-solid fa-bars"></i></a></div>
+    </header>
+    <p class="order">Want to order head to<a href="ContactUs.html">Contact Us </a> section</p>
+<!-- SmartBin Types Table -->
+<section class="services-section">
+    <div class="container">
+        <table class="smartbin-table">
+            <thead>
+                <tr>
+                    <th>SmartBin Type</th>
+                    <th>Features</th>
+                    <th>Ideal Usage</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Basic SmartBin</td>
+                    <td>
+                        - Fill-level sensors <br>
+                        - Real-time monitoring <br>
+                        - Durable design
+                    </td>
+                    <td>Low-traffic areas, general waste collection</td>
+                    <td>₹999</td>
+                </tr>
+                <tr>
+                    <td>Advanced SmartBin</td>
+                    <td>
+                        - Solar power <br>
+                        - Waste compaction <br>
+                        - Odor control system <br>
+                        - Real-time monitoring
+                    </td>
+                    <td>High-traffic areas, public spaces</td>
+                    <td>₹2599</td>
+                </tr>
+                <tr>
+                    <td>Compact SmartBin</td>
+                    <td>
+                        - Fill-level sensors <br>
+                        - Real-time monitoring <br>
+                        - Compact design
+                    </td>
+                    <td>Indoor spaces, offices, apartments</td>
+                    <td>₹799</td>
+                </tr>
+                <tr>
+                    <td>Large-Capacity SmartBin</td>
+                    <td>
+                        - High-capacity storage <br>
+                        - Reinforced design <br>
+                        - Real-time monitoring
+                    </td>
+                    <td>Parks, malls, high-traffic outdoor areas</td>
+                    <td>₹5599</td>
+                </tr>
+                <tr>
+                    <td>Smart Recycling Bin</td>
+                    <td>
+                        - Multi-compartment segregation <br>
+                        - Fill-level sensors for each compartment <br>
+                        - Real-time monitoring
+                    </td>
+                    <td>Recycling programs, eco-friendly facilities</td>
+                    <td>₹3999</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024  smart<span style="color: aqua;">bin</span> | Innovating Urban Waste Management</p>
+        </div>
+         <div class="social-footer">
+    <a href="https://github.com/smartbin" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="https://linkedin.com/in/smartbin" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://twitter.com/smartbins" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="mailto:youremail@example.com"><i class="fas fa-envelope"></i></a>
+  </div>
+    </footer>
+     <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const toggleButton = document.querySelector(".toggle");
+        const navbar = document.querySelector(".navbar");
+    
+        toggleButton.addEventListener("click", function () {
+            navbar.classList.toggle("show");
+        });
+    });
+    </script>
+</body>
+</html>
